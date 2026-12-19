@@ -10,6 +10,8 @@ No account. No sign-up. No internet. Nothing tracked.
 
 <br>
 
+**[Website](https://ybz-spendly.vercel.app)**
+&nbsp;&nbsp;·&nbsp;&nbsp;
 [**⬇️ Download for Android (APK)**](https://expo.dev/artifacts/eas/78Lwef2Ki2ICTnfaE5KKtVorAYvsS2iO-QFsmATP_4E.apk)
 &nbsp;&nbsp;·&nbsp;&nbsp;
 [**⬇️ Download for iPhone (IPA)**](https://expo.dev/artifacts/eas/1suZErq_LDu6WaYx4trSeIcmflm9b2XrogLfa_WReqo.ipa)
@@ -58,6 +60,8 @@ No account. No sign-up. No internet. Nothing tracked.
 | --- | --- | --- |
 | 🤖 **Android** | [Spendly.apk](https://expo.dev/artifacts/eas/78Lwef2Ki2ICTnfaE5KKtVorAYvsS2iO-QFsmATP_4E.apk) | Open the link on your phone, download, and tap the file. If asked, allow installing apps from your browser. |
 | 🍏 **iPhone** | [Spendly.ipa](https://expo.dev/artifacts/eas/1suZErq_LDu6WaYx4trSeIcmflm9b2XrogLfa_WReqo.ipa) | This file isn't from the App Store, so it has to be *sideloaded* with a tool like **AltStore** or **Sideloadly** and your own Apple ID. |
+
+Or read more on the website: **[ybz-spendly.vercel.app](https://ybz-spendly.vercel.app)**.
 
 ---
 
