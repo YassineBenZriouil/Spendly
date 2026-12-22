@@ -12,9 +12,9 @@ No account. No sign-up. No internet. Nothing tracked.
 
 **[Website](https://ybz-spendly.vercel.app)**
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[**⬇️ Download for Android (APK)**](https://expo.dev/artifacts/eas/78Lwef2Ki2ICTnfaE5KKtVorAYvsS2iO-QFsmATP_4E.apk)
+[**⬇️ Download for Android (APK)**](https://ybz-spendly.vercel.app/#install)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[**⬇️ Download for iPhone (IPA)**](https://expo.dev/artifacts/eas/1suZErq_LDu6WaYx4trSeIcmflm9b2XrogLfa_WReqo.ipa)
+[**⬇️ Download for iPhone (IPA)**](https://ybz-spendly.vercel.app/#install)
 
 <br>
 
@@ -58,8 +58,8 @@ No account. No sign-up. No internet. Nothing tracked.
 
 | | Download | How to install |
 | --- | --- | --- |
-| 🤖 **Android** | [Spendly.apk](https://expo.dev/artifacts/eas/78Lwef2Ki2ICTnfaE5KKtVorAYvsS2iO-QFsmATP_4E.apk) | Open the link on your phone, download, and tap the file. If asked, allow installing apps from your browser. |
-| 🍏 **iPhone** | [Spendly.ipa](https://expo.dev/artifacts/eas/1suZErq_LDu6WaYx4trSeIcmflm9b2XrogLfa_WReqo.ipa) | This file isn't from the App Store, so it has to be *sideloaded* with a tool like **AltStore** or **Sideloadly** and your own Apple ID. |
+| 🤖 **Android** | [Spendly.apk](https://ybz-spendly.vercel.app/#install) | Open the link on your phone, download, and tap the file. If asked, allow installing apps from your browser. |
+| 🍏 **iPhone** | [Spendly.ipa](https://ybz-spendly.vercel.app/#install) | This file isn't from the App Store, so it has to be *sideloaded* with a tool like **AltStore** or **Sideloadly** and your own Apple ID. |
 
 Or read more on the website: **[ybz-spendly.vercel.app](https://ybz-spendly.vercel.app)**.
 
@@ -321,6 +321,6 @@ Everything on screen moves smoothly instead of jumping: each digit of an amount 
 
 **Spendly** · made to be the quickest way to know where your money goes.
 
-[⬇️ Android APK](https://expo.dev/artifacts/eas/78Lwef2Ki2ICTnfaE5KKtVorAYvsS2iO-QFsmATP_4E.apk) &nbsp;·&nbsp; [⬇️ iPhone IPA](https://expo.dev/artifacts/eas/1suZErq_LDu6WaYx4trSeIcmflm9b2XrogLfa_WReqo.ipa)
+[⬇️ Android APK](https://ybz-spendly.vercel.app/#install) &nbsp;·&nbsp; [⬇️ iPhone IPA](https://ybz-spendly.vercel.app/#install)
 
 </div>
