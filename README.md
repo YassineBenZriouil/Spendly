@@ -10,11 +10,11 @@ No account. No sign-up. No internet. Nothing tracked.
 
 <br>
 
-**[Website](https://ybz-spendly.vercel.app)**
+**[Website](https://spendly.benzriouil.com)**
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[**⬇️ Download for Android (APK)**](https://ybz-spendly.vercel.app/#install)
+[**⬇️ Download for Android (APK)**](https://spendly.benzriouil.com/#install)
 &nbsp;&nbsp;·&nbsp;&nbsp;
-[**⬇️ Download for iPhone (IPA)**](https://ybz-spendly.vercel.app/#install)
+[**⬇️ Download for iPhone (IPA)**](https://spendly.benzriouil.com/#install)
 
 <br>
 
@@ -58,10 +58,10 @@ No account. No sign-up. No internet. Nothing tracked.
 
 | | Download | How to install |
 | --- | --- | --- |
-| 🤖 **Android** | [Spendly.apk](https://ybz-spendly.vercel.app/#install) | Open the link on your phone, download, and tap the file. If asked, allow installing apps from your browser. |
-| 🍏 **iPhone** | [Spendly.ipa](https://ybz-spendly.vercel.app/#install) | This file isn't from the App Store, so it has to be *sideloaded* with a tool like **AltStore** or **Sideloadly** and your own Apple ID. |
+| 🤖 **Android** | [Spendly.apk](https://spendly.benzriouil.com/#install) | Open the link on your phone, download, and tap the file. If asked, allow installing apps from your browser. |
+| 🍏 **iPhone** | [Spendly.ipa](https://spendly.benzriouil.com/#install) | This file isn't from the App Store, so it has to be *sideloaded* with a tool like **AltStore** or **Sideloadly** and your own Apple ID. |
 
-Or read more on the website: **[ybz-spendly.vercel.app](https://ybz-spendly.vercel.app)**.
+Or read more on the website: **[spendly.benzriouil.com](https://spendly.benzriouil.com)**.
 
 ---
 
@@ -321,6 +321,6 @@ Everything on screen moves smoothly instead of jumping: each digit of an amount 
 
 **Spendly** · made to be the quickest way to know where your money goes.
 
-[⬇️ Android APK](https://ybz-spendly.vercel.app/#install) &nbsp;·&nbsp; [⬇️ iPhone IPA](https://ybz-spendly.vercel.app/#install)
+[⬇️ Android APK](https://spendly.benzriouil.com/#install) &nbsp;·&nbsp; [⬇️ iPhone IPA](https://spendly.benzriouil.com/#install)
 
 </div>
